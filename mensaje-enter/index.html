@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mensaje al presionar enter</title>
+    <link rel="stylesheet" href="../tailwind.css">
+</head>
+<body>
+    <header class="text-3xl flex justify-center mb-4 border-b-2 p-4">
+        <h1>Mensaje al presionar enter</h1>
+    </header>
+    <main class="bg-gray-500 max-w-xl flex flex-col justify-center mx-auto rounded-xl">
+        <section class="m-2 flex justify-center p-4">
+            <article class="flex flex-col w-100 gap-2">
+                <label for="tarea" class="text-white" >Ingrese la tarea:</label>
+                <input type="text" name="tarea" id="tarea" class="text-white">
+                <button class="bg-black text-white p-2 rounded-lg" id="agregar">Agregar Tarea</button>
+            </article>
+        </section>
+        <section class="flex flex-col items-center mx-auto justify-center mt-4 mb-4">
+            <h3 class="text-white">Tareas</h3>
+            <ul id="lista-tareas" class="flex flex-col text-white items-center mx-auto">
+                
+            </ul>
+        </section>
+    </main>
+</body>
+<script src="./node.js"></script>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora IMC</title>
+    <link rel="stylesheet" href="../tailwind.css">
+</head>
+<body class="bg-amber-100">
+    <header>
+        <h1 class="text-3xl flex justify-center border-b-2 p-4">Calculadora IMC</h1>
+    </header>
+    <main>
+        <section class="flex flex-col justify-center mx-auto items-center mt-4 bg-red-200 max-w-md gap-2 rounded-lg">
+            <div class="mt-2">
+                <label for="peso">Ingrese su peso en KG:</label>
+                <input type="number" name="peso" id="peso"class="bg-white rounded-sm">
+            </div>
+            <div>
+                <label for="estatura">Ingrese su estatura en metros</label>
+                <input type="number" name="estatura" id="estatura" step="any" class="bg-white rounded-sm">
+            </div>
+            <div>
+                <button class="bg-black text-white p-1 rounded-sm m-2" id="calcular">Calcular</button>
+            </div>
+            <div>
+                <span id="resultado"></span>
+            </div>
+        </section>
+    </main>
+</body>
+<script src="./node.js"></script>
+</html>

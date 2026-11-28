@@ -1,0 +1,14 @@
+section {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+section button {
+    min-width: 100%;
+    padding: 2rem;
+}
+
+button {
+    margin-top: 2rem;
+}

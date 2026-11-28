@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verificador de contraseñas</title>
+    <link rel="stylesheet" href="../tailwind.css">
+</head>
+<body class="bg-[#FFF0C9]">
+    <header>
+        <h1 class="text-3xl flex justify-center border-b-2 p-4">Verificador de contraseñas</h1>
+    </header>
+    <main >
+        <section class="flex flex-col justify-center mx-auto max-w-lg gap-2 m-4 p-4 bg-white rounded-lg">
+            <label for="contraseña">Ingrese una contraseña</label>
+            <input type="password" name="contraseña" id="contraseña" minlength="6">
+            <p id="indicador" class="rounded-sm p-2"></p>
+        </section>
+    </main>
+</body>
+<script src="./node.js"></script>
+</html>

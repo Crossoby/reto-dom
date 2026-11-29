@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarjeta de perfil en vivo</title>
+    <link rel="stylesheet" href="../tailwind.css">
+</head>
+<body class="bg-[#F7F3EA]">
+    <header>
+        <h1 class="text-3xl font-bold flex justify-center  p-4 max-w-lg mx-auto">Tarjeta de perfil en vivo</h1>
+        <hr class="mx-auto mt-3 max-w-3/12 border-t-4 border-[#B85C42]">
+    </header>
+    <main>
+        <section class="grid grid-cols-2 gap-4 w-full max-w-3xl mx-auto mt-4 p-4">
+            <article class="bg-white gap-4 flex flex-col p-4 rounded-xl">
+                <div class="flex flex-col">
+                    <label class="font-bold" for="url-foto">URL de la foto</label>
+                    <input class="border rounded-sm p-1 mt-2" type="url" name="url-foto" id="url-foto" placeholder="ej: https://ejemplo.com">
+                </div>
+                <div class="flex flex-col">
+                    <label class="font-bold" for="nombre">Nombre</label>
+                    <input class="border rounded-sm p-1 mt-2" type="text" name="nombre" id="nombre" placeholder="ej: Ana torres">
+                </div>
+                <div class="flex flex-col">
+                    <label class="font-bold" for="profesion">Profesión</label>
+                    <input class="border rounded-sm p-1 mt-2" type="text" name="profesion" id="profesion" placeholder="ej: Ingeniero">
+                </div>
+            </article>
+            <article class="bg-white p-4 rounded-xl bg-linear-to-b from-[#DCE8DE] from-35% to-white to-35%">
+                <article class="font-bold flex flex-col items-center gap-2">
+                    <img class="size-32 rounded-full object-cover mx-auto" id="imagen-tarjeta" alt="Foto de perfil">
+                    <div class="text-3xl" id="nombre-tarjeta">Tu nombre</div>
+                    <div class="font-medium text-[#B85C42] text-xl" id="profesion-tarjeta">Tu profesión</div>
+                </article>
+            </article>
+        </section>
+    </main>
+</body>
+<script src="./node.js"></script>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de compras</title>
+    <link rel="stylesheet" href="../tailwind.css">
+</head>
+<body class="bg-zinc-500">
+    <header>
+        <h1 class="text-3xl flex justify-center text-white border-b-2 p-4">Lista de compras</h1>
+    </header>
+    <main>
+        <section class="bg-white flex flex-col justify-center mx-auto max-w-lg items-center rounded-lg m-4">
+            <div class="border-2 m-2 p-2 rounded-md">
+                <label for="producto">Ingrese un prodcuto:</label>
+                <input type="text" name="producto" id="producto">
+            </div>
+            <div>
+                <button class="bg-black text-white p-2 rounded-md m-2" id="boton">Agregar</button>
+            </div>
+            <div>
+                <ul id="lista">
+
+                </ul>
+            </div>
+        </section>
+    </main>
+</body>
+<script src="./node.js"></script>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semáforo interactivo</title>
+    <link rel="stylesheet" href="../tailwind.css">
+</head>
+<body>
+    <header>
+        <h1 class="text-3xl flex justify-center p-4 font-bold font">Semáforo interactivo</h1>
+    </header>
+    <main class="flex justify-center items-center">
+        <section class="border w-150 rounded-2xl">
+            <div class="bg-white max-w-auto max-h-2/5 flex justify-center mx-auto  p-8 rounded-2xl">
+                <article id="colores" class="bg-black max-w-2/7 object-cover p-2 gap-2 flex flex-col rounded-2xl">
+                    <img class="size-15 rounded-full" id="imagen-rojo" src="./img/rojo.avif" alt="color rojo">
+                    <img class="size-15 rounded-full" id="imagen-amarillo" src="./img/amarillo.png" alt="color amarillo">
+                    <img class="size-15 rounded-full" id="imagen-verde" src="./img/verde.png" alt="color verde">
+                </article>
+                <article class="flex flex-col m-8 gap-4">
+                    <button class="border rounded-md px-6 py-1 block-inline flex justify-start items-center gap-2" id="rojo"><span><img class="rounded-full size-4" src="./img/rojo.avif" alt=""></span>Rojo</button>
+                    <button class="border rounded-md px-6 py-1 block-inline flex justify-start items-center gap-2" id="amarillo"><span><img src="./img/amarillo.png" class="rounded-full size-4" alt=""></span>Amarillo</button>
+                    <button class="border rounded-md px-6 py-1 block-inline flex justify-start items-center gap-2" id="verde"><span><img src="./img/verde.png" class="rounded-full size-4" alt=""></span>Verde</button>
+                </article>
+            </div>
+            <div>
+                <p class="flex justify-center bg-[#FEF3C7] max-w-md mx-auto mb-4 p-2 rounded-xl font-bold text-xl" id="estado">Seleccione un boton</p>
+            </div>
+        </section>
+    </main>
+</body>
+<script src="./node.js"></script>
+</html>
